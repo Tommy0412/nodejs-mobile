@@ -3,8 +3,12 @@ name: Build
 on:
   push:
     branches: [update22-9-0]
+    tags:
+      - '**'
   pull_request:
     branches: [update22-9-0]
+  release:
+    types: [published]
 
 env:
   SCCACHE_GHA_ENABLED: 'true'
